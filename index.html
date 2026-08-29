@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heart Arrhythmia and Environmental Influence</title>
+    <style>
+      :root {
+        --bg: #f3f7fa;
+        --panel: #ffffff;
+        --primary: #1f4f75;
+        --primary-dark: #163c5a;
+        --accent: #dfeaf4;
+        --text: #1d2a32;
+        --muted: #5d707d;
+        --line: #d6e1ea;
+        --shadow: rgba(19, 46, 66, 0.08);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(to bottom, #edf4f8, #f7fafc);
+        color: var(--text);
+        line-height: 1.7;
+      }
+
+      .container {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 32px 20px 48px;
+      }
+
+      .topbar {
+        background: var(--primary-dark);
+        color: #fff;
+        padding: 18px 0;
+        border-bottom: 4px solid #b7d1e8;
+      }
+
+      .topbar .container {
+        padding-top: 0;
+        padding-bottom: 0;
+      }
+
+      .brand {
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        font-size: 0.82rem;
+        font-weight: 700;
+      }
+
+      .page-title {
+        margin: 0;
+        padding: 18px 0 10px;
+        font-size: 0.95rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      h1 {
+        margin: 0 0 18px;
+        font-size: clamp(2.2rem, 4vw, 3.3rem);
+        line-height: 1.2;
+        color: var(--primary-dark);
+      }
+
+      .intro {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-left: 6px solid var(--primary);
+        box-shadow: 0 8px 18px var(--shadow);
+        padding: 28px 28px 22px;
+        margin: 24px 0 32px;
+      }
+
+      .intro p {
+        margin: 0;
+        font-size: 1.04rem;
+      }
+
+      .content-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 24px;
+        margin-top: 24px;
+      }
+
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 24px 22px;
+        box-shadow: 0 6px 16px var(--shadow);
+      }
+
+      .card h2 {
+        margin-top: 0;
+        margin-bottom: 14px;
+        font-size: 1.25rem;
+        color: var(--primary);
+      }
+
+      .card p,
+      .card li {
+        color: var(--text);
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 20px;
+      }
+
+      .link-box {
+        margin: 32px 0 18px;
+        padding: 22px 24px;
+        background: var(--accent);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+      }
+
+      .link-box a {
+        color: var(--primary-dark);
+        font-weight: 700;
+      }
+
+      footer {
+        margin-top: 40px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.92rem;
+        text-align: center;
+      }
+
+      @media (max-width: 600px) {
+        .intro,
+        .card {
+          padding-left: 18px;
+          padding-right: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container">
+        <div class="brand">Cardiac Health Review</div>
+      </div>
+    </header>
+
+    <main class="container">
+      <p class="page-title">Clinical Research Brief</p>
+      <h1>Heart Arrhythmia and the Influence of Geography and Environment</h1>
+
+      <section class="intro">
+        <p>
+          Heart arrhythmia refers to an abnormal heartbeat rhythm, and it can range from mild
+          discomfort to a serious medical emergency. This page explores a key question: could
+          where people live and the environmental conditions around them influence the risk,
+          severity, or detection of arrhythmia? The aim is to consider both scientific evidence
+          and practical public health patterns in a thoughtful, evidence-based way.
+        </p>
+      </section>
+
+      <div class="content-grid">
+        <section class="card">
+          <h2>Why this matters</h2>
+          <p>
+            Arrhythmias can affect blood flow, oxygen delivery, and overall cardiovascular health.
+            They may be linked to heart disease, stress, dehydration, medication effects, and
+            underlying metabolic conditions. Understanding how geography and environment shape risk
+            may help clinicians, researchers, and communities identify vulnerable populations and
+            design prevention strategies.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Initial ideas</h2>
+          <p>
+            A first hypothesis is that environmental stressors may contribute to arrhythmia risk
+            through multiple pathways. Heat exposure, air pollution, poor sleep quality, extreme
+            weather events, and unequal access to healthcare may all influence cardiovascular stress.
+            Geographic differences in lifestyle, diet, pollution burden, and healthcare access also
+            deserve close attention.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Possible directions</h2>
+          <ul>
+            <li>Compare regional patterns in heart rhythm disorders and environmental exposure.</li>
+            <li>Study how heat waves or air quality events may trigger symptoms in higher-risk groups.</li>
+            <li>Examine whether access to preventive care differs between urban and rural communities.</li>
+            <li>Review how lifestyle, diet, and climate influence cardiovascular health over time.</li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="link-box">
+        <strong>Useful resource:</strong>
+        <a href="https://www.cdc.gov/heartdisease/" target="_blank" rel="noopener noreferrer">
+          CDC Heart Disease Information
+        </a>
+      </div>
+
+      <section class="card">
+        <h2>Summary</h2>
+        <p>
+          While heart arrhythmia is influenced by personal and medical factors, environmental and
+          geographic context may also matter. A stronger understanding of these patterns could help
+          improve early warning, prevention, and equitable care. This project is best viewed as an
+          initial exploration, one that should be supported by data, clinical expertise, and public
+          health evidence.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Clinical Health Review | Exploring cardiovascular risk in context
+    </footer>
+  </body>
+</html>
