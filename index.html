@@ -6,15 +6,18 @@
     <title>Heart Arrhythmia and Environmental Influence</title>
     <style>
       :root {
-        --bg: #f3f7fa;
+        --bg: #fffaf2;
         --panel: #ffffff;
-        --primary: #1f4f75;
-        --primary-dark: #163c5a;
-        --accent: #dfeaf4;
-        --text: #1d2a32;
-        --muted: #5d707d;
-        --line: #d6e1ea;
-        --shadow: rgba(19, 46, 66, 0.08);
+        --primary: #0a73b8;
+        --primary-dark: #0d4f8b;
+        --highlight: #ffb703;
+        --accent: #e7f4ff;
+        --soft-red: #ff7a7a;
+        --soft-green: #7ec8a4;
+        --text: #1c2430;
+        --muted: #586778;
+        --line: #dfeaf4;
+        --shadow: rgba(12, 53, 83, 0.12);
       }
 
       * {
@@ -24,7 +27,7 @@
       body {
         margin: 0;
         font-family: Arial, Helvetica, sans-serif;
-        background: linear-gradient(to bottom, #edf4f8, #f7fafc);
+        background: linear-gradient(180deg, #fffaf2 0%, #f2f9ff 100%);
         color: var(--text);
         line-height: 1.7;
       }
@@ -56,10 +59,10 @@
       }
 
       .topbar {
-        background: var(--primary-dark);
+        background: linear-gradient(90deg, var(--primary-dark), #0c6bb4);
         color: #fff;
         padding: 18px 0;
-        border-bottom: 4px solid #b7d1e8;
+        border-bottom: 4px solid var(--highlight);
       }
 
       .topbar .container {
@@ -76,26 +79,27 @@
 
       .page-title {
         margin: 0;
-        padding: 18px 0 10px;
-        font-size: 0.8rem;
+        padding: 18px 0 8px;
+        font-size: 0.78rem;
         letter-spacing: 0.14em;
         text-transform: uppercase;
-        color: var(--muted);
+        color: var(--primary);
+        font-weight: 700;
       }
 
       h1 {
         margin: 0 0 18px;
-        font-size: clamp(2rem, 4vw, 2.7rem);
-        line-height: 1.25;
+        font-size: clamp(2.2rem, 4vw, 3rem);
+        line-height: 1.15;
         color: var(--primary-dark);
       }
 
       .intro {
-        background: var(--panel);
+        background: linear-gradient(135deg, #fff, #f4f9ff);
         border: 1px solid var(--line);
-        border-left: 6px solid var(--primary);
+        border-left: 6px solid var(--highlight);
         box-shadow: 0 8px 18px var(--shadow);
-        padding: 28px 28px 22px;
+        padding: 24px 24px 20px;
         margin: 24px 0 32px;
       }
 
@@ -112,18 +116,18 @@
       }
 
       .card {
-        background: var(--panel);
+        background: linear-gradient(180deg, #ffffff 0%, #f9fcff 100%);
         border: 1px solid var(--line);
-        border-radius: 8px;
+        border-radius: 14px;
         padding: 24px 22px;
-        box-shadow: 0 6px 16px var(--shadow);
+        box-shadow: 0 8px 18px var(--shadow);
       }
 
       .card h2 {
         margin-top: 0;
         margin-bottom: 14px;
-        font-size: 1.25rem;
-        color: var(--primary);
+        font-size: 1.2rem;
+        color: var(--primary-dark);
       }
 
       .icon-row {
@@ -137,7 +141,7 @@
         width: 42px;
         height: 42px;
         border-radius: 12px;
-        background: #eaf2f9;
+        background: linear-gradient(135deg, #fff2c6, #dff4ff);
         border: 1px solid var(--line);
         display: flex;
         align-items: center;
@@ -147,7 +151,7 @@
       .icon-box svg {
         width: 22px;
         height: 22px;
-        stroke: var(--primary);
+        stroke: var(--primary-dark);
       }
 
       .card p,
@@ -163,9 +167,10 @@
       .link-box {
         margin: 32px 0 18px;
         padding: 22px 24px;
-        background: var(--accent);
-        border: 1px solid var(--line);
-        border-radius: 8px;
+        background: linear-gradient(135deg, #eaf7ff, #fff7d6);
+        border: 1px solid #d8eaf8;
+        border-radius: 12px;
+        box-shadow: 0 8px 16px rgba(13, 79, 139, 0.06);
       }
 
       .link-box a {
@@ -206,9 +211,9 @@
           <h1>Could where you live affect heart rhythm?</h1>
           <section class="intro">
             <p>
-              Heart arrhythmia means the heart beats in an unusual pattern. It can feel a little odd,
-              or it can be serious. This page looks at a simple question: might things like climate,
-              air quality, and location play a role in heart rhythm problems?
+              Heart arrhythmia means the heart beats in an unusual pattern. It can feel strange,
+              or it can be serious. More and more people are asking whether climate, air quality,
+              and local conditions may play a role in heart rhythm problems.
             </p>
           </section>
         </div>
@@ -216,18 +221,22 @@
         <div class="hero-visual" aria-label="Medical illustration of a heart and environment">
           <svg viewBox="0 0 300 240" width="100%" height="100%" role="img" aria-label="Heart rhythm and environment graphic">
             <circle cx="235" cy="72" r="52" fill="#dfeaf4" stroke="#6c9fc5" stroke-width="2"/>
-            <path d="M200 72c0-16 13-29 29-29 9 0 18 4 24 11 6-7 15-11 24-11 16 0 29 13 29 29 0 22-22 31-53 57-31-26-53-35-53-57z" fill="#d75a5a" opacity="0.9"/>
-            <path d="M70 156 L110 156 L130 126 L155 188 L185 108 L217 156 L245 156" fill="none" stroke="#2d6b9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="70" cy="156" r="6" fill="#2d6b9f"/>
-            <circle cx="110" cy="156" r="6" fill="#2d6b9f"/>
-            <circle cx="130" cy="126" r="6" fill="#2d6b9f"/>
-            <circle cx="155" cy="188" r="6" fill="#2d6b9f"/>
-            <circle cx="185" cy="108" r="6" fill="#2d6b9f"/>
-            <circle cx="217" cy="156" r="6" fill="#2d6b9f"/>
-            <circle cx="245" cy="156" r="6" fill="#2d6b9f"/>
-            <path d="M210 38c12 0 21 10 21 22 0 12-9 21-21 21s-21-9-21-21c0-12 9-22 21-22z" fill="#9fd3a4" opacity="0.7"/>
-            <path d="M228 28c14 10 24 20 24 36 0 14-9 23-24 31" fill="none" stroke="#7bbf8a" stroke-width="3" stroke-linecap="round"/>
-            <path d="M206 98c10 6 14 16 14 27 0 4-1 8-3 12" fill="none" stroke="#7bbf8a" stroke-width="3" stroke-linecap="round"/>
+            <path d="M200 72c0-16 13-29 29-29 9 0 18 4 24 11 6-7 15-11 24-11 16 0 29 13 29 29 0 22-22 31-53 57-31-26-53-35-53-57z" fill="#ff6b6b" opacity="0.9"/>
+            <path d="M70 156 L110 156 L130 126 L155 188 L185 108 L217 156 L245 156" fill="none" stroke="#0d6eb8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="70" cy="156" r="6" fill="#0d6eb8"/>
+            <circle cx="110" cy="156" r="6" fill="#0d6eb8"/>
+            <circle cx="130" cy="126" r="6" fill="#0d6eb8"/>
+            <circle cx="155" cy="188" r="6" fill="#0d6eb8"/>
+            <circle cx="185" cy="108" r="6" fill="#0d6eb8"/>
+            <circle cx="217" cy="156" r="6" fill="#0d6eb8"/>
+            <circle cx="245" cy="156" r="6" fill="#0d6eb8"/>
+            <path d="M210 38c12 0 21 10 21 22 0 12-9 21-21 21s-21-9-21-21c0-12 9-22 21-22z" fill="#8bd3a5" opacity="0.8"/>
+            <path d="M228 28c14 10 24 20 24 36 0 14-9 23-24 31" fill="none" stroke="#5aa67c" stroke-width="3" stroke-linecap="round"/>
+            <path d="M206 98c10 6 14 16 14 27 0 4-1 8-3 12" fill="none" stroke="#5aa67c" stroke-width="3" stroke-linecap="round"/>
+            <g fill="#f7b801">
+              <circle cx="50" cy="48" r="8"/>
+              <circle cx="270" cy="185" r="7"/>
+            </g>
           </svg>
         </div>
       </div>
@@ -243,9 +252,9 @@
             <h2>Why it matters</h2>
           </div>
           <p>
-            Irregular heartbeats can be linked to stress, dehydration, illness, and other health
-            issues. If the environment matters too, it could help explain why some communities seem
-            more affected than others.
+            Irregular heartbeats can happen for many reasons: stress, dehydration, illness, or other
+            health problems. If the environment also plays a role, it could help explain why some
+            regions or communities seem more affected than others.
           </p>
         </section>
 
@@ -256,12 +265,11 @@
                 <path d="M4 12h4l2-6 4 12 2-6h4"/>
               </svg>
             </div>
-            <h2>Early ideas</h2>
+            <h2>What researchers are looking at</h2>
           </div>
           <p>
-            Heat, pollution, poor air quality, and limited access to care may all add pressure on the
-            heart. Lifestyle and local conditions can also make a difference, especially for people
-            already at higher risk.
+            Heat, pollution, poor air quality, and limited access to care may all put extra strain on
+            the heart. Local lifestyle and climate patterns may also be part of the bigger picture.
           </p>
         </section>
 
@@ -272,13 +280,13 @@
                 <path d="M6 19V8m6 11V5m6 14v-8"/>
               </svg>
             </div>
-            <h2>Possible areas to explore</h2>
+            <h2>Big questions</h2>
           </div>
           <ul>
-            <li>Urban vs. rural health patterns</li>
-            <li>Heat waves and heart stress</li>
-            <li>Air pollution and cardiovascular risk</li>
-            <li>Access to healthcare and early screening</li>
+            <li>Are heart rhythm problems more common in some places?</li>
+            <li>Can heat waves or smoke days trigger problems?</li>
+            <li>Does access to care change the outcome?</li>
+            <li>How do daily habits and climate work together?</li>
           </ul>
         </section>
       </div>
@@ -291,10 +299,10 @@
       </div>
 
       <section class="card">
-        <h2>Quick summary</h2>
+        <h2>Bottom line</h2>
         <p>
-          Heart rhythm problems are influenced by many things, including health, stress, and lifestyle.
-          Geography and the environment may also matter, and that is worth looking at more closely.
+          Heart rhythm problems are not caused by one thing alone. Health, stress, lifestyle, and the
+          environment all matter. This is an important topic for everyday health and public health.
         </p>
       </section>
     </main>
